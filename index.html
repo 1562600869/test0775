@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>星座连线 - 黄道星座学习工具</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <h1 class="title">✨ 黄道星座</h1>
+            <p class="subtitle">点击星座名称查看连线</p>
+            
+            <div class="constellation-list" id="constellationList">
+            </div>
+            
+            <div class="controls">
+                <div class="control-item">
+                    <label class="switch">
+                        <input type="checkbox" id="showAllLines">
+                        <span class="slider"></span>
+                    </label>
+                    <span class="control-label">显示全部连线</span>
+                </div>
+                <div class="control-item">
+                    <label class="switch">
+                        <input type="checkbox" id="showStarNames" checked>
+                        <span class="slider"></span>
+                    </label>
+                    <span class="control-label">悬停显示星名</span>
+                </div>
+            </div>
+            
+            <div class="info-panel">
+                <h3>当前选中</h3>
+                <div id="selectedInfo" class="selected-info">
+                    <p class="hint">点击左侧星座名称开始学习</p>
+                </div>
+            </div>
+        </aside>
+        
+        <main class="star-map">
+            <canvas id="skyCanvas"></canvas>
+            <div id="tooltip" class="tooltip"></div>
+        </main>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
